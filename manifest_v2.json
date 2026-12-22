@@ -1,0 +1,37 @@
+{
+  "item": {
+    "id": "b.b.b.series",
+    "restype": "series",
+    "name": "系列测试",
+    "description": "Bbb",
+    "preview": [
+      "media/images.png"
+    ],
+    "icon": "media/zmjjkk-220x220-fitcontain-q99-gb283-s1.png.webp",
+    "cover": "media/image_3x2.png",
+    "author": [
+      {
+        "name": "Searchstars",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {},
+  "ext": {
+    "series": {
+      "items": [
+        {
+          "resourceId": "979894167620",
+          "label": "操。！表盘",
+          "image": "media/zmjjkk-220x220-fitcontain-q99-gb283-s1.png.webp"
+        },
+        {
+          "resourceId": "b.b.b.b.b.qa",
+          "label": "操。！快应用",
+          "image": "media/zmjjkk-220x220-fitcontain-q99-gb283-s1.png.webp"
+        }
+      ]
+    }
+  }
+}
